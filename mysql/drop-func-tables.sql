@@ -1,0 +1,67 @@
+-- MySQL version of drop-func-tables.sql
+-- Note: MySQL DROP FUNCTION does not accept parameter type signatures
+
+DROP FUNCTION IF EXISTS new_user;
+DROP FUNCTION IF EXISTS new_project;
+DROP FUNCTION IF EXISTS new_plate_set;
+DROP FUNCTION IF EXISTS new_plate_set_from_group;
+DROP FUNCTION IF EXISTS get_num_samples_for_plate_set;
+DROP FUNCTION IF EXISTS assoc_plate_ids_with_plate_set_id;
+DROP FUNCTION IF EXISTS new_plate;
+DROP FUNCTION IF EXISTS new_sample;
+DROP FUNCTION IF EXISTS new_target;
+DROP FUNCTION IF EXISTS new_target_layout_name;
+DROP FUNCTION IF EXISTS bulk_target_upload;
+DROP FUNCTION IF EXISTS new_assay_run;
+DROP FUNCTION IF EXISTS get_ids_for_sys_names;
+DROP FUNCTION IF EXISTS get_number_samples_for_psid;
+DROP FUNCTION IF EXISTS new_plate_layout;
+DROP FUNCTION IF EXISTS reformat_plate_set;
+DROP FUNCTION IF EXISTS process_assay_run_data;
+DROP FUNCTION IF EXISTS get_scatter_plot_data;
+DROP FUNCTION IF EXISTS new_hit_list;
+DROP FUNCTION IF EXISTS process_access_ids;
+DROP FUNCTION IF EXISTS create_layout_records;
+DROP FUNCTION IF EXISTS get_all_data_for_assay_run;
+DROP FUNCTION IF EXISTS rearray_transfer_samples;
+DROP FUNCTION IF EXISTS global_search;
+DROP FUNCTION IF EXISTS delete_neg_response;
+DROP FUNCTION IF EXISTS get_all_sessions;
+
+-- MySQL DROP TRIGGER requires the table name
+DROP TRIGGER IF EXISTS delete_neg_value;
+
+DROP TABLE IF EXISTS lnuser_groups;
+DROP TABLE IF EXISTS sess_person;
+DROP TABLE IF EXISTS person;
+DROP TABLE IF EXISTS sessions;
+DROP TABLE IF EXISTS project;
+DROP TABLE IF EXISTS plate_format;
+DROP TABLE IF EXISTS plate_type;
+DROP TABLE IF EXISTS plate_layout_name;
+DROP TABLE IF EXISTS layout_source_dest;
+DROP TABLE IF EXISTS target;
+DROP TABLE IF EXISTS target_layout_name;
+DROP TABLE IF EXISTS target_layout;
+DROP TABLE IF EXISTS plate_set;
+DROP TABLE IF EXISTS plate_plate_set;
+DROP TABLE IF EXISTS plate;
+DROP TABLE IF EXISTS well;
+DROP TABLE IF EXISTS sample;
+DROP TABLE IF EXISTS well_sample;
+DROP TABLE IF EXISTS assay_type;
+DROP TABLE IF EXISTS assay_run;
+DROP TABLE IF EXISTS assay_result;
+DROP TABLE IF EXISTS assay_result_pre;
+DROP TABLE IF EXISTS hit_list;
+DROP TABLE IF EXISTS hit_sample;
+DROP TABLE IF EXISTS well_type;
+DROP TABLE IF EXISTS plate_layout;
+DROP TABLE IF EXISTS import_plate_layout;
+DROP TABLE IF EXISTS temp_accs_id;
+DROP TABLE IF EXISTS rearray_pairs;
+DROP TABLE IF EXISTS worklists;
+DROP TABLE IF EXISTS well_numbers;
+DROP TABLE IF EXISTS assay_run_stats;
+DROP TABLE IF EXISTS temp_barcode_id;
+DROP TABLE IF EXISTS config;
